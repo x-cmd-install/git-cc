@@ -3,7 +3,7 @@
   binname: git-cc
   visiblename: git-cc
   version: 0.2.8_rc0
-  origversion: 0.2.8_rc0-1
+  origversion: 0.2.8_rc0-3
   status: devel
   summary: a git extension to help write conventional commits
   maintainers:
