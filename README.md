@@ -47,12 +47,12 @@ Total: **4,534** lines of code across **24** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 2 | 3 | 0 | 0 | 0 | 8 |
-| 360d | 2025-12-28 | 2 | 4 | 1 | 0 | 2 | 17 |
-| last720d | 2025-01-02 | 4 | 4 | 1 | 3 | 2 | 27 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 2 | 3 | 0 | 0 | 0 | 8 |
+| 360d | 2025-12-29 | 2 | 4 | 1 | 0 | 2 | 17 |
+| last720d | 2025-01-03 | 4 | 4 | 1 | 3 | 2 | 27 |
 
 ## Release assets
 
@@ -77,10 +77,6 @@ Total: **4,534** lines of code across **24** files in the top 5 languages.
 | [git-cc_0.2.8-rc0_windows_amd64.zip](https://github.com/SKalt/git-cc/releases/download/v0.2.8-rc0/git-cc_0.2.8-rc0_windows_amd64.zip) | 2.8 MiB | `native/win/x64` |
 | [git-cc_0.2.8-rc0_windows_arm64.zip](https://github.com/SKalt/git-cc/releases/download/v0.2.8-rc0/git-cc_0.2.8-rc0_windows_arm64.zip) | 2.6 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **2** distros on [repology.org](https://repology.org/project/git-cc). **1** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for git-cc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `git-cc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +86,4 @@ Install metadata for git-cc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:48:15Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:52:51Z._
