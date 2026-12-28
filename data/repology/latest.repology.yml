@@ -25,3 +25,16 @@
     - permissive
   categories:
     - devel
+- repo: vaur
+  srcname: git-cc
+  binname: git-cc
+  visiblename: git-cc
+  version: 0.2.8_rc0
+  origversion: 0.2.8_rc0-3
+  status: devel
+  summary: a git extension to help write conventional commits
+  maintainers:
+    - fbf-prog64@aur
+  licenses:
+    - LicenseRef-PolyForm-Free-Trial-1.0.0
+    - PolyForm-Noncommercial-1.0.0
